@@ -11,4 +11,9 @@
     <color name="col0p1c1">#6841A1</color>
     <color name="col0p1c2">#7691C4</color>
     <color name="col0p1c3">#98B0DD</color>
+
+    <color name="col0p2c1">#6841A1</color>
+    <color name="col0p2c2">#7691C4</color>
+    <color name="col0p2c3">#98B0DD</color>
+
 </resources>

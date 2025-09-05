@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+
+    <color name="Negro">#474447</color>
+    <color name="Blanco">#F2F2F2</color>
+
+
+    <color name="col0p1c1">#6841A1</color>
+    <color name="col0p1c2">#7691C4</color>
+    <color name="col0p1c3">#98B0DD</color>
 </resources>

@@ -26,14 +26,10 @@ public class MainActivity extends AppCompatActivity {
         Usuario = findViewById(R.id.x1);
 
 
-        contador();
     }
 
 
 
 
 
-    private void contador() {
-        dvfkajdrfhearhf
-    }
 }

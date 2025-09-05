@@ -59,7 +59,7 @@ dependencies {
     implementation 'org.rajawali3d:rajawali:1.1.777'
     implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.23' // Última versión disponible
 
-/*
+
     android.applicationVariants.all { variant ->
         variant.outputs.all {
             def task = tasks.create(name: "printSigningReport${variant.name.capitalize()}", type: Exec) {
@@ -70,6 +70,6 @@ dependencies {
                         '-keypass', 'android'
             }
         }
-    }*/
+    }
 
 }

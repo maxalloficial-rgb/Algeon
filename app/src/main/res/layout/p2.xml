@@ -3,38 +3,45 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
     android:padding="24dp"
     android:background="#FFFFFF">
 
+
     <!-- Título -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/imnvn2"/>
+
     <TextView
-        android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Bienvenido"
+        android:layout_margin="20dp"
+        android:layout_gravity="center_horizontal"
         android:textSize="16dp"
         android:textStyle="bold"
-        android:textColor="#474447"
+        android:textColor="@color/col0p2c1"
         android:layout_marginBottom="40dp" />
 
     <!-- Botón para iniciar sesión -->
     <Button
-        android:id="@+id/btnLogin"
+        android:id="@+id/bi12322"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Iniciar Sesión"
-        android:backgroundTint="#2196F3"
-        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/col0p1c2"
+        android:textColor="@color/Blanco"
         android:layout_marginBottom="16dp" />
 
     <!-- Botón para registrarse -->
     <Button
-        android:id="@+id/btnRegister"
+        android:id="@+id/bi12323"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Registrarse"
-        android:backgroundTint="#4CAF50"
-        android:textColor="#FFFFFF" />
+        android:backgroundTint="@color/col0p1c2"
+        android:textColor="@color/Blanco" />
 
 </LinearLayout>

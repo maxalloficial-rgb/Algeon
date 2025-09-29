@@ -60,11 +60,11 @@
             <!-- 6 imagen libro -->
             <ImageView
                 android:id="@+id/alco6"
-                android:layout_width="100dp"
+                android:layout_width="70dp"
                 android:layout_height="100dp"
                 android:layout_gravity="center_horizontal"
                 android:gravity="center"
-                android:src="@drawable/imnvn7" />
+                android:src="@drawable/imnvn30" />
 
             <!-- 7 texto libro -->
             <TextView
@@ -104,11 +104,11 @@
             <!-- 10 imagen tienda -->
             <ImageView
                 android:id="@+id/alco10"
-                android:layout_width="100dp"
+                android:layout_width="70dp"
                 android:layout_height="100dp"
                 android:layout_gravity="center_horizontal"
                 android:gravity="center"
-                android:src="@drawable/imnvn7" />
+                android:src="@drawable/imnvn29" />
 
             <!-- 11 texto tienda -->
             <TextView
@@ -146,10 +146,10 @@
             <!-- 14 imagen comida -->
             <ImageView
                 android:id="@+id/alco14"
-                android:layout_width="100dp"
+                android:layout_width="70dp"
                 android:layout_height="100dp"
                 android:layout_gravity="center_horizontal"
-                android:src="@drawable/imnvn7" />
+                android:src="@drawable/imnvn28" />
 
             <!-- 15 texto comida -->
             <TextView
@@ -297,6 +297,42 @@
                     android:layout_gravity="center_vertical" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+    <!-- 18 Comidas desplegadas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:id="@+id/alco29"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/imnvn25"
+            android:visibility="gone"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:id="@+id/alco30"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/imnvn26"
+            android:visibility="gone"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:id="@+id/alco31"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:visibility="gone"
+            android:src="@drawable/imnvn27"
+            android:layout_weight="1"/>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

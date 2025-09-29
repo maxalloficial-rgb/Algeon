@@ -14,7 +14,6 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class P1 extends AppCompatActivity {
     private ProgressBar progressBar;
-    private ImageView imageView;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,36 +22,19 @@ public class P1 extends AppCompatActivity {
         setContentView(R.layout.p1);
 
         progressBar = findViewById(R.id.progressBar);
-        imageView = findViewById(R.id.bi12323);
 
-        startProgressBar();
+        startProgressBar(progressBar); // Llamada a la función
     }
 
-    private void startProgressBar() {
-        final int totalTime = 3000; // 2000 ms (2 segundos)
+    private void startProgressBar(ProgressBar progressBar) {
+        final int totalTime = 2000; // 2000 ms (2 segundos)
         final int steps = 100;      // de 0 a 100
         final int delay = totalTime / steps; // 20 ms por paso
-
-        final float startBias = 0.146f;
-        final float endBias = 0.855f;
 
         new Thread(() -> {
             for (int i = 0; i <= steps; i++) {
                 int progress = i;
-                float bias = startBias + (endBias - startBias) * (progress / 100f);
-
-                runOnUiThread(() -> {
-                    // Avanzar ProgressBar
-                    progressBar.setProgress(progress);
-
-                    // Mover la ImageView en el ConstraintLayout
-                    ConstraintLayout layout = (ConstraintLayout) imageView.getParent();
-                    ConstraintSet set = new ConstraintSet();
-                    set.clone(layout);
-                    set.setHorizontalBias(imageView.getId(), bias);
-                    set.applyTo(layout);
-                });
-
+                runOnUiThread(() -> progressBar.setProgress(progress));
                 try {
                     Thread.sleep(delay);
                 } catch (InterruptedException e) {

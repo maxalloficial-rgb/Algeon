@@ -5,7 +5,7 @@
     <item android:id="@android:id/background">
         <shape android:shape="rectangle">
             <corners android:radius="20dp" />
-            <solid android:color="@color/Negro"/> <!-- Color de fondo -->
+            <solid android:color="@color/Blanco"/> <!-- Color de fondo -->
         </shape>
     </item>
 
@@ -14,7 +14,7 @@
         <clip>
             <shape android:shape="rectangle">
                 <corners android:radius="20dp" />
-                <solid android:color="@color/col0p1c2"/> <!-- Color de relleno -->
+                <solid android:color="@color/col0p1c3"/> <!-- Color de relleno -->
             </shape>
         </clip>
     </item>

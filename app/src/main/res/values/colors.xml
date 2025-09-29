@@ -4,16 +4,26 @@
     <color name="white">#FFFFFFFF</color>
 
 
-    <color name="Negro">#474447</color>
+    <color name="Negro">#181F23</color>
     <color name="Blanco">#F2F2F2</color>
+    <color name="Azul">#95B4D2</color>
 
+    <color name="col0p1c1">#EBC4C3</color>
+    <color name="col0p1c2">#D78987</color>
+    <color name="col0p1c3">#BC3A37</color>
+    <color name="col0p1c4">#AA3131</color>
+    <color name="col0p1c5">#961B18</color>
 
-    <color name="col0p1c1">#6841A1</color>
-    <color name="col0p1c2">#7691C4</color>
-    <color name="col0p1c3">#98B0DD</color>
+    <color name="col0p2c1">#F4EFC3</color>
+    <color name="col0p2c2">#E9DF88</color>
+    <color name="col0p2c3">#DAC939</color>
+    <color name="col0p2c4">#D8903A</color>
+    <color name="col0p2c5">#945426</color>
 
-    <color name="col0p2c1">#6841A1</color>
-    <color name="col0p2c2">#7691C4</color>
-    <color name="col0p2c3">#98B0DD</color>
+    <color name="col0p3c1">#D5EAC4</color>
+    <color name="col0p3c2">#ACD689</color>
+    <color name="col0p3c3">#74BB3A</color>
+    <color name="col0p3c4">#66A62C</color>
+    <color name="col0p3c5">#478523</color>
 
 </resources>

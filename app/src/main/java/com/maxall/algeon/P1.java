@@ -1,5 +1,6 @@
 package com.maxall.algeon;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.ImageView;
 import android.widget.ProgressBar;
@@ -25,7 +26,6 @@ public class P1 extends AppCompatActivity {
 
         startProgressBar(progressBar); // Llamada a la función
     }
-
     private void startProgressBar(ProgressBar progressBar) {
         final int totalTime = 2000; // 2000 ms (2 segundos)
         final int steps = 100;      // de 0 a 100
@@ -41,6 +41,13 @@ public class P1 extends AppCompatActivity {
                     e.printStackTrace();
                 }
             }
+
+            // Cuando termine la barra de progreso, cambiar a P4.java
+            runOnUiThread(() -> {
+                Intent intent = new Intent(P1.this, P4.class);
+                startActivity(intent);
+            });
         }).start();
     }
+
 }

@@ -34,11 +34,20 @@ public class P4 extends AppCompatActivity {
         btn10 = findViewById(R.id.alco31);
 
 
+        // Me envía al creador de salas
+        btn3.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(P4.this, P5.class);
+                startActivity(intent);
+            }
+        });
+
         // Me envía a la sección de libros
         btn5.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent = new Intent(P4.this, P6.class);
+                Intent intent = new Intent(P4.this, P5.class);
                 startActivity(intent);
             }
         });
@@ -57,7 +66,7 @@ public class P4 extends AppCompatActivity {
         btn7.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent = new Intent(P4.this, P7.class);
+                Intent intent = new Intent(P4.this, P5.class);
                 startActivity(intent);
             }
         });

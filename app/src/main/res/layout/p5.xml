@@ -45,11 +45,11 @@
                 android:layout_width="80.0dip"
                 android:layout_height="80.0dip"
                 android:layout_margin="20.0dip"
-                android:src="@drawable/rs29"
-                android:tint="@color/Negro"
+                android:src="@drawable/imnvn32"
                 android:rotation="-90.0"
                 app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/Negro" />
 
             <LinearLayout
                 android:gravity="left"
@@ -102,7 +102,7 @@
                 android:layout_marginLeft="40.0dip"
                 android:layout_marginTop="60.0dip"
                 android:layout_marginRight="40.0dip"
-                android:backgroundTint="@color/col0p3c1"
+                android:backgroundTint="#E4E3E3"
                 app:layout_constraintEnd_toStartOf="@+id/alco1"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/alco3">
@@ -228,7 +228,7 @@
                         android:layout_width="40.0dip"
                         android:layout_height="40.0dip"
                         android:src="@drawable/rs69"
-                        app:tint="#ff6ac0ff" />
+                        app:tint="#CCE3EF" />
 
                     <TextView
                         android:id="@+id/alco18"
@@ -414,7 +414,7 @@
                         android:layout_width="40.0dip"
                         android:layout_height="40.0dip"
                         android:src="@drawable/rs74"
-                        app:tint="#ffa7b9c6" />
+                        app:tint="#7487ED" />
 
                     <TextView
                         android:id="@+id/alco36"
@@ -444,7 +444,7 @@
                         android:layout_width="41.0dip"
                         android:layout_height="30.0dip"
                         android:src="@drawable/rs75"
-                        app:tint="#ff9fea13" />
+                        app:tint="#81BB10" />
 
                     <TextView
                         android:id="@+id/alco39"
@@ -464,7 +464,7 @@
                 android:id="@+id/alco40"
                 android:background="@drawable/fondo12"
                 android:padding="5.0dip"
-                android:visibility="visible"
+                android:visibility="gone"
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10.0dip"

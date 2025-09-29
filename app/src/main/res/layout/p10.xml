@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/Blanco"
+    android:padding="20.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+
+    <TextView
+        android:id="@+id/alco1"
+        android:textSize="12.0dip"
+        android:textColor="@color/Negro"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/fondo18"
+        android:padding="20.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="Pregunta:\nSi tienes 12 manzanas y las repartes en partes iguales entre 4 amigos, cuántas manzanas recibe cada uno?" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@color/Blanco"
+        android:padding="20.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="190.0dip">
+
+        <TextView
+            android:id="@+id/alco2"
+            android:textSize="12.0dip"
+            android:textColor="@color/Negro"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/fondo19"
+            android:paddingLeft="20.0dip"
+            android:paddingTop="10.0dip"
+            android:paddingRight="20.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:text="Grupo A\n(0)"
+            android:layout_weight="1.0"
+            android:backgroundTint="#FFD600" />
+
+        <TextView
+            android:id="@+id/alco3"
+            android:textSize="15.0dip"
+            android:textStyle="bold"
+            android:textColor="@color/Negro"
+            android:gravity="center"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50.0dip"
+            android:text="0 vs 0"
+            android:layout_weight="1.0"
+            android:backgroundTint="@color/Blanco" />
+
+        <TextView
+            android:id="@+id/alco4"
+            android:textSize="15.0dip"
+            android:textColor="@color/Negro"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/fondo19"
+            android:paddingLeft="20.0dip"
+            android:paddingTop="12.0dip"
+            android:paddingRight="20.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:text="Grupo B\n(0)"
+            android:layout_weight="1.0"
+            android:backgroundTint="#6DFF00" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/fondo1"
+        android:paddingLeft="20.0dip"
+        android:paddingRight="20.0dip"
+        android:paddingBottom="20.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1.0"
+        android:backgroundTint="@color/Azul"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="80.0dip"
+            android:backgroundTint="@color/Azul">
+
+            <TextView
+                android:id="@+id/alco5"
+                android:textSize="12.0dip"
+                android:textColor="@color/Negro"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:background="@drawable/fondo12"
+                android:padding="10.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="60.0dip"
+                android:text="Es parte del grupo amarillo"
+                android:backgroundTint="@color/Blanco"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <ImageView
+                android:id="@+id/alco6"
+                android:background="@drawable/fondo2"
+                android:padding="10.0dip"
+                android:layout_width="50.0dip"
+                android:layout_height="50.0dip"
+                android:src="@drawable/rs77"
+                android:layout_marginStart="20.0dip"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="80.0dip"
+            android:layout_marginTop="5.0dip"
+            android:layout_marginBottom="5.0dip"
+            android:backgroundTint="@color/Negro">
+
+            <TextView
+                android:id="@+id/alco7"
+                android:textSize="12.0dip"
+                android:textColor="@color/Negro"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:background="@drawable/fondo12"
+                android:padding="10.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="60.0dip"
+                android:text="Deberá responder usted"
+                android:backgroundTint="@color/Blanco"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <ImageView
+                android:id="@+id/alco8"
+                android:background="@drawable/fondo2"
+                android:padding="10.0dip"
+                android:layout_width="50.0dip"
+                android:layout_height="50.0dip"
+                android:src="@drawable/rs24"
+                android:layout_marginStart="20.0dip"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@color/Blanco"
+        android:layout_width="fill_parent"
+        android:layout_height="60.0dip">
+
+        <TextView
+            android:id="@+id/alco9"
+            android:textSize="15.0dip"
+            android:textColor="@color/Negro"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/fondo18"
+            android:layout_width="fill_parent"
+            android:layout_height="60.0dip"
+            android:text="Buscar Pregunta"
+            android:layout_weight="1.0" />
+
+        <TextView
+            android:id="@+id/alco10"
+            android:textSize="15.0dip"
+            android:textColor="@color/Negro"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/fondo18"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="60.0dip"
+            android:text="Revelar Usuarios"
+            android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -13,9 +13,27 @@
         android:theme="@style/Theme.Algeon"
         tools:targetApi="31">
         <activity
-            android:name=".P6"
-            android:exported="false"
-            android:theme="@style/Theme.Algeon" />
+            android:name=".Actividades.P14"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.P13"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.P12"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.P11"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.p10"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.P9"
+            android:screenOrientation="landscape"
+            android:exported="false" />
+        <activity
+            android:name=".Actividades.P8"
+            android:exported="false" />
         <activity
             android:name=".P5"
             android:exported="false" />

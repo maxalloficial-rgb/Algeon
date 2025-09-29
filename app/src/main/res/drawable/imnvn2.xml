@@ -14,7 +14,7 @@
         <clip>
             <shape android:shape="rectangle">
                 <corners android:radius="20dp" />
-                <solid android:color="@color/col0p1c3"/> <!-- Color de relleno -->
+                <solid android:color="@color/col0p3c3"/> <!-- Color de relleno -->
             </shape>
         </clip>
     </item>

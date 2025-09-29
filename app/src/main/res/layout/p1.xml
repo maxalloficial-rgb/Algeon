@@ -24,7 +24,7 @@
         android:id="@+id/imageView"
         android:layout_width="match_parent"
         android:layout_height="250dp"
-        android:background="@color/Negro"
+        android:background="@color/Azul"
         app:layout_constraintBottom_toBottomOf="parent" />
 
     <LinearLayout
@@ -68,7 +68,7 @@
         android:layout_marginTop="30dp"
         android:gravity="center"
         android:text="Fomentando la constancia en el aprendizaje de las matemáticas"
-        android:textColor="@color/Blanco"
+        android:textColor="@color/Negro"
         android:textSize="15dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -96,7 +96,7 @@
         android:gravity="center"
         android:textSize="12dp"
         android:text="Desarrollado con tecnología de Maxall"
-        android:textColor="@color/Blanco"
+        android:textColor="@color/Negro"
         app:layout_constraintTop_toBottomOf="@+id/progressBar" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -13,6 +13,12 @@
         android:theme="@style/Theme.Algeon"
         tools:targetApi="31">
         <activity
+            android:name=".Tienda.P16"
+            android:exported="false" />
+        <activity
+            android:name=".Tienda.P15"
+            android:exported="false" />
+        <activity
             android:name=".Actividades.P14"
             android:exported="false" />
         <activity
@@ -29,8 +35,8 @@
             android:exported="false" />
         <activity
             android:name=".Actividades.P9"
-            android:screenOrientation="landscape"
-            android:exported="false" />
+            android:exported="false"
+            android:screenOrientation="landscape" />
         <activity
             android:name=".Actividades.P8"
             android:exported="false" />

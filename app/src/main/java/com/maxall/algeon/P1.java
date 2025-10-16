@@ -22,7 +22,7 @@ public class P1 extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.p1);
 
-        progressBar = findViewById(R.id.progressBar);
+        progressBar = findViewById(R.id.alco7);
 
         startProgressBar(progressBar); // Llamada a la función
     }

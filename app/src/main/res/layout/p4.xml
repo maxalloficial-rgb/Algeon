@@ -170,7 +170,6 @@
         android:id="@+id/alco16"
         android:layout_width="200dp"
         android:layout_height="200dp"
-        android:scaleType="centerCrop"
         android:src="@drawable/imnvn16"
         android:layout_marginBottom="50dp"
         app:layout_constraintBottom_toBottomOf="parent"

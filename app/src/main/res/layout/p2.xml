@@ -1,43 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:gravity="center"
     android:orientation="vertical"
-    android:padding="24dp"
     android:background="#FFFFFF">
 
 
-    <!-- Título -->
-
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:src="@drawable/imnvn35"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Bienvenido"
-        android:layout_margin="20dp"
-        android:layout_gravity="center_horizontal"
-        android:textSize="16dp"
+        android:fontFamily="@font/nordicchance"
+        android:gravity="center_vertical"
+        android:text="Algeon"
+        android:textColor="@color/col0p4c3"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Transformando la forma de aprender matematicas"
+        android:layout_gravity="center"
+        android:layout_marginBottom="200dp"
+        android:textColor="@color/col0p4c3"
+        android:textSize="15dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="20dp"
+        android:text="Registrarse ahora"
         android:textStyle="bold"
-        android:textColor="@color/col0p2c1"
-        android:layout_marginBottom="40dp" />
-
-    <!-- Botón para iniciar sesión -->
-    <Button
-        android:id="@+id/bi12322"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Iniciar Sesión"
-        android:backgroundTint="@color/col0p1c2"
         android:textColor="@color/Blanco"
-        android:layout_marginBottom="16dp" />
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="@drawable/fondo2"
+        android:backgroundTint="@color/col0p5c1"/>
 
-    <!-- Botón para registrarse -->
-    <Button
-        android:id="@+id/bi12323"
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="O"/>
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Registrarse"
-        android:backgroundTint="@color/col0p1c2"
-        android:textColor="@color/Blanco" />
+        android:layout_marginHorizontal="20dp"
+        android:textSize="20dp"
+        android:text="Iniciar sesion"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/col0p5c1"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="@drawable/fondo20"/>
+
+
 
 </LinearLayout>

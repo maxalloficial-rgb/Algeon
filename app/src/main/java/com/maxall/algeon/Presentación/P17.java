@@ -9,6 +9,7 @@ import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.maxall.algeon.P1;
+import com.maxall.algeon.P2;
 import com.maxall.algeon.R;
 
 import de.hdodenhof.circleimageview.CircleImageView;
@@ -69,7 +70,7 @@ public class P17 extends AppCompatActivity {
                     actualizarVista();
                 } else {
                     // Si ya mostró las 4, ir a P1
-                    Intent intent = new Intent(P17.this, P1.class);
+                    Intent intent = new Intent(P17.this, P2.class);
                     startActivity(intent);
                     finish(); // Evita volver atrás a esta pantalla
                 }

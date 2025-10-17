@@ -40,6 +40,7 @@
         android:textSize="15dp"/>
 
     <TextView
+        android:id="@+id/alco1"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="20dp"
@@ -57,7 +58,9 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
         android:text="O"/>
+
     <TextView
+        android:id="@+id/alco2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="20dp"

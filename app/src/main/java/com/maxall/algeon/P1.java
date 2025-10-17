@@ -1,20 +1,20 @@
 package com.maxall.algeon;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.widget.ImageView;
 import android.widget.ProgressBar;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.constraintlayout.widget.ConstraintLayout;
-import androidx.constraintlayout.widget.ConstraintSet;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
+
+import com.maxall.algeon.Presentación.P17;
 
 public class P1 extends AppCompatActivity {
     private ProgressBar progressBar;
+    private SharedPreferences sharedPreferences;
+    private static final String PREFS_NAME = "AlgeonPrefs";
+    private static final String KEY_LOGGED_IN = "loggedIn";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,10 +22,23 @@ public class P1 extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.p1);
 
+        sharedPreferences = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
+
         progressBar = findViewById(R.id.alco7);
 
-        startProgressBar(progressBar); // Llamada a la función
+        // Verificar si el usuario ya está logueado
+        boolean isLoggedIn = sharedPreferences.getBoolean(KEY_LOGGED_IN, false);
+        if (!isLoggedIn) {
+            // Si no está logueado, mandar a P17
+            Intent intent = new Intent(P1.this, P17.class);
+            startActivity(intent);
+            finish(); // Evitar que vuelva a P1 con el botón atrás
+        } else {
+            // Si ya está logueado, iniciar la barra de progreso normal
+            startProgressBar(progressBar);
+        }
     }
+
     private void startProgressBar(ProgressBar progressBar) {
         final int totalTime = 2000; // 2000 ms (2 segundos)
         final int steps = 100;      // de 0 a 100
@@ -42,12 +55,12 @@ public class P1 extends AppCompatActivity {
                 }
             }
 
-            // Cuando termine la barra de progreso, cambiar a P4.java
+            // Cuando termine la barra de progreso, cambiar a P2.java
             runOnUiThread(() -> {
-                Intent intent = new Intent(P1.this, P4.class);
+                Intent intent = new Intent(P1.this, P2.class);
                 startActivity(intent);
+                finish();
             });
         }).start();
     }
-
 }

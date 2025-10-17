@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "861688025466",
+    "firebase_url": "https://algeon-75777-default-rtdb.firebaseio.com",
     "project_id": "algeon-75777",
     "storage_bucket": "algeon-75777.firebasestorage.app"
   },
@@ -12,7 +13,20 @@
           "package_name": "com.maxall.algeon"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "861688025466-s65f9h314l6mq753ca9f4bt10s41om03.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.maxall.algeon",
+            "certificate_hash": "d4591db63c139656e43cdbeadbd843200204c0ea"
+          }
+        },
+        {
+          "client_id": "861688025466-pjvcc1f3311kmh0bvcbn35mrpdkj6qg2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyC8lcFOWw1P9rVJaYXlqhaTliDxcjEMvsU"
@@ -20,7 +34,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861688025466-pjvcc1f3311kmh0bvcbn35mrpdkj6qg2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

@@ -13,7 +13,7 @@
         android:theme="@style/Theme.Algeon"
         tools:targetApi="31">
         <activity
-            android:name=".P1"
+            android:name=".Presentación.P17"
             android:exported="false" />
         <activity
             android:name=".Tienda.P16"
@@ -56,7 +56,7 @@
             android:name=".P2"
             android:exported="false" />
         <activity
-            android:name=".Presentación.P17"
+            android:name=".P1"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

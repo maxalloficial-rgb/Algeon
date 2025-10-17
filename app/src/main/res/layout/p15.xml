@@ -1,10 +1,482 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Tienda.P15">
+    android:orientation="vertical">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/Blanco"
+        android:orientation="vertical"
+        android:paddingTop="40dp"
+        android:paddingHorizontal="16dp">
+
+
+        <!-- Encabezado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/ic_user"
+                android:contentDescription="Foto de perfil"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/circle_mask"
+                android:padding="2dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tienda"
+                android:textColor="@color/col0p4c3"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+        </LinearLayout>
+        <!-- Filtros -->
+
+
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <!-- Sección: Hecho para Ita -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/alco1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/col0p5c2"
+                    android:text="Comida"
+                    android:textColor="@color/col0p4c3"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/alco2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/col0p5c2"
+                    android:text="Camisas"
+                    android:textColor="@color/col0p4c3"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/alco3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/col0p5c2"
+                    android:text="Accesorios"
+                    android:textColor="@color/col0p4c3"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/alco4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/col0p5c2"
+                    android:text="Zapatos"
+                    android:textColor="@color/col0p4c3"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/alco5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Frutas"
+            android:textColor="@color/col0p4c3"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Lista horizontal de mixes -->
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android ="Comidas">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Tarjeta 1 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:layout_marginEnd="12dp">
+
+                    <ImageView
+                        android:id="@+id/alco6"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix1" />
+
+                    <TextView
+                        android:id="@+id/alco7"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fresas"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+
+                    <TextView
+                        android:id="@+id/alco8"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="90 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 2 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco9"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco10"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Manzana"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+                    <TextView
+                        android:id="@+id/alco11"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="110 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 3 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco12"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco13"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Banana"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+                    <TextView
+                        android:id="@+id/alco14"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="80 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/alco15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vegetales"
+            android:textColor="@color/col0p4c3"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Lista horizontal de mixes -->
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="Comidas">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Tarjeta 1 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:layout_marginEnd="12dp">
+
+                    <ImageView
+                        android:id="@+id/alco16"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix1" />
+
+                    <TextView
+                        android:id="@+id/alco17"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Zanahoria"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+
+                    <TextView
+                        android:id="@+id/alco18"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="4dp"
+                        android:text="90 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 2 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco19"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco20"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Brocoli"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+                    <TextView
+                        android:id="@+id/alco21"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="100 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 3 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco22"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco23"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Calabaza"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+                    <TextView
+                        android:id="@+id/alco24"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="115 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/alco25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cereales y granos"
+            android:textColor="@color/col0p4c3"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Lista horizontal de mixes -->
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="Comidas">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Tarjeta 1 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg"
+                    android:layout_marginEnd="12dp">
+
+                    <ImageView
+                        android:id="@+id/alco26"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix1" />
+
+                    <TextView
+                        android:id="@+id/alco27"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Avena"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+
+                    <TextView
+                        android:id="@+id/alco28"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="120 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 2 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco29"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco30"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Arroz"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+                    <TextView
+                        android:id="@+id/alco31"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="80 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp"
+                        android:paddingHorizontal="4dp" />
+                </LinearLayout>
+
+                <!-- Tarjeta 3 -->
+                <LinearLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_bg">
+
+                    <ImageView
+                        android:id="@+id/alco32"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/mix2" />
+
+                    <TextView
+                        android:id="@+id/alco33"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Maiz"
+                        android:textColor="@color/col0p4c3"
+                        android:textStyle="bold"
+                        android:textSize="20dp"
+                        android:padding="4dp"/>
+
+                    <TextView
+                        android:id="@+id/alco34"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="4dp"
+                        android:text="110 Monedas"
+                        android:textColor="@color/Negro"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+</ScrollView>
